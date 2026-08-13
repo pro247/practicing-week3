@@ -1,0 +1,95 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Rule A: Very general */
+p {
+    color: blue;
+}
+
+/* Rule B: More specific */
+#alert-text {
+    color: red;
+}
+
+nav a {
+    text-decoration: none;
+    color: #D4A017;
+}
+
+ul>li {
+    list-style-type: none;
+}
+
+h2+p {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #0D9488
+}
+
+p.note {
+    background: #FEF9c3;
+    padding: 0.5rem;
+    border-left: 4px solid #D4A017;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Merriweather', serif;
+}
+
+/*content*/
+.card {
+    width: 320px;
+    height: auto;
+
+    /*padding */
+    padding: 1.5rem;
+    padding: 1rem 2rem;
+
+    /*border */
+    border: 2px solid #0D9488;
+    border-radius: 8px;
+
+    /*margin */
+    margin: 1rem auto;
+}
+
+.flag {
+    width: 600px;
+    height: 400px;
+}
+
+.band {
+    height: 33.33%;
+}
+
+.black-band {
+    background-color: #000000;
+}
+
+.red-band {
+    background-color: #CE1126;
+}
+
+.green-band {
+    background-color: #21A339;
+}
+
+.black-band {
+    position: relative;
+}
+
+.sun {
+    width: 80px;
+    height: 80px;
+    background-color: #CE1126;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+}
